@@ -1,0 +1,87 @@
+name: safespend
+description: "A new Flutter project."
+ 
+publish_to: 'none'  
+ 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+ 
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3 #responsif
+  lottie: ^3.2.0
+  # cupertino_icons: ^1.0.8
+  provider: ^6.1.4 #memungkinkan widget dipakai di global
+  fl_chart: ^0.64.0
+  intl: ^0.19.0 #dd mm yyyy
+
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.3
+  cloud_firestore: ^5.6.7
+
+  uuid: ^4.5.1 #convert id unik untuk menghindari duplikat
+  flutter_datetime_picker_plus: ^2.2.0 #tgl lebih variatif
+  font_awesome_flutter: ^10.8.0 #icon
+  percent_indicator: ^4.2.5 #bar percent
+  shared_preferences: ^2.5.3
+  flutter_speed_dial: ^7.0.0 #Floating
+  
+  excel: ^2.0.0
+  path_provider: ^2.1.5 #akses file 
+  permission_handler: ^12.0.0+1 #izin 
+
+  http: ^1.4.0 #gemini
+  crypto: ^3.0.6
+ 
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter 
+  flutter_lints: ^4.0.0
+
+flutter_icons: 
+  android: true
+  ios: false
+  image_path: "assets/images/logofix.png"
+ 
+flutter:
+  uses-material-design: true
+ 
+  assets:
+    - assets/images/
+
+ 
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/montserrat/Montserrat-Black.ttf
+    - family: Montserrat Regular
+      fonts:
+        - asset: assets/fonts/montserrat/Montserrat-Bold.ttf
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans/OpenSans-ExtraBold.ttf   
+    - family: OpenSans 1
+      fonts:
+        - asset: assets/fonts/OpenSans/OpenSans-Bold.ttf 
+    - family: OpenSans 2
+      fonts:
+        - asset: assets/fonts/OpenSans/OpenSans-SemiBold.ttf   
+    - family: Lato
+      fonts:
+        - asset: assets/fonts/Lato/Lato-Black.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto/Roboto-Bold.ttf
+    - family: Sfpro
+      fonts:
+        - asset: assets/fonts/sfpro/SF-Pro-Display-Black.ttf
+
+
+
+    

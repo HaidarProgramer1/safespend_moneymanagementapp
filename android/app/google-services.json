@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "513619904102",
+    "project_id": "safespend-8f9c2",
+    "storage_bucket": "safespend-8f9c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513619904102:android:57393d02eccb3b5c47cfa7",
+        "android_client_info": {
+          "package_name": "com.example.safespend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1s4Zq7tQZY9z1T79fqswHNt6RiY2v-WA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

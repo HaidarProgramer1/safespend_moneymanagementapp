@@ -1,0 +1,5 @@
+-keep class com.it_nomads.fluttersecurestorage.** { *; }
+-keep class io.flutter.plugin.** { *; }
+-keep class io.flutter.embedding.** { *; }
+-keep class com.google.firebase.** { *; }
+-dontwarn io.flutter.embedding.**
